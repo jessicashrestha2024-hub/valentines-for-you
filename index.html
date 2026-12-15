@@ -1,1 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Universe ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <audio id="backgroundMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicButton" class="music-button" onclick="toggleMusic()">
+    ♫ Play our song
+  </button>
+
+  <div id="hearts"></div>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">FEBRUARY 14 · A LITTLE SOMETHING FOR YOU</p>
+      <h1>To My Favorite Person ❤️</h1>
+      <p>Some things are too special for ordinary messages.</p>
+      <p id="timeMessage"></p>
+
+      <div class="envelope" id="envelope">
+        💌
+      </div>
+
+      <button class="main-button" onclick="openLetter()">
+        Open your surprise ♡
+      </button>
+    </section>
+
+    <div id="loveContent" class="hidden">
+
+      <section class="section">
+        <p class="eyebrow">A LETTER FROM MY HEART</p>
+        <h2>My Love,</h2>
+        <p>
+          I don't think I will ever find enough words to explain
+          what you mean to me. You have become such an important
+          part of my life, and I am so grateful that I get to love you.
+        </p>
+        <p>
+          I love your smile, your little habits, the way you make
+          ordinary moments special, and the comfort I find in your presence.
+        </p>
+        <p>
+          I don't need every day to be perfect. I just want to
+          experience life with you, learn with you, and keep choosing you.
+        </p>
+        <p class="signature">Always yours. ❤️</p>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">A LITTLE LIST</p>
+        <h2>14 Reasons Why I Love You</h2>
+        <p>Click each heart to discover a reason.</p>
+        <div id="reasons" class="reasons"></div>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">OUR LITTLE UNIVERSE</p>
+        <h2>Memories I Want to Keep Forever</h2>
+        <div class="memories">
+          <div class="memory">📸<p>Our favorite picture</p></div>
+          <div class="memory">💕<p>Our first special memory</p></div>
+          <div class="memory">🌷<p>A moment I wish I could relive</p></div>
+        </div>
+        <p class="small">We'll add our real photographs here.</p>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">A LETTER FROM THE FUTURE</p>
+        <h2>When I Dream About Us...</h2>
+        <p>
+          I imagine us growing together, achieving our dreams,
+          traveling to beautiful places, and creating a home filled
+          with laughter.
+        </p>
+        <p>
+          I want to celebrate your successes, support you through
+          difficult days, and keep discovering new things about you.
+        </p>
+        <p>
+          I don't know exactly what the future holds, but I hope
+          we get to experience so much of it together.
+        </p>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">MY PROMISES</p>
+        <h2>Things I Promise You</h2>
+        <ul class="promises">
+          <li>To keep choosing us.</li>
+          <li>To celebrate your achievements.</li>
+          <li>To listen and understand.</li>
+          <li>To keep making you smile.</li>
+          <li>To grow with you.</li>
+          <li>To never take our little moments for granted.</li>
+        </ul>
+      </section>
+
+      <section class="valentine" id="valentine">
+        <p class="eyebrow">ONE LAST QUESTION</p>
+        <h2>Will You Be My Valentine, Again and Always?</h2>
+        <p>There is only one answer I am hoping for. 🥺</p>
+
+        <div class="button-area" id="buttonArea">
+          <button class="yes-button" onclick="sayYes()">
+            YES! ❤️
+          </button>
+          <button class="no-button" id="noButton" onclick="sayNo()">
+            NO 🙄
+          </button>
+        </div>
+
+        <div id="capybara" class="hidden">
+          <div class="capybara-face">🦫</div>
+          <h2>STOP RIGHT THERE! 😤</h2>
+          <h3>VALENTINE'S SECURITY DEPARTMENT</h3>
+          <p>
+            THE NO BUTTON HAS BEEN PERMANENTLY REMOVED.
+          </p>
+          <p class="pointing">👉 CLICK YES. THIS IS AN ORDER.</p>
+        </div>
+
+        <div id="celebration" class="hidden">
+          <h1>YAYYYYY! ❤️😭</h1>
+          <h2>I KNEW IT!</h2>
+          <p>Congratulations! You are officially my Valentine.</p>
+          <p>Now go give me a hug. 🥰</p>
+        </div>
+      </section>
+
+      <footer>
+        <h2>Here's to us. ❤️</h2>
+        <p>Today, tomorrow, and all the days yet to come.</p>
+        <p>Made with all my love, just for you.</p>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
